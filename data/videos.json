@@ -1,7 +1,53 @@
 {
   "region": "GB",
-  "updatedAt": "2026-12-05T03:38:54.993Z",
+  "updatedAt": "2026-12-05T21:17:36.337Z",
   "matches": [
+    {
+      "id": "YZradnSYexs",
+      "publishedAt": "2026-12-05T19:49:37Z",
+      "matchday": 12,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 68,
+      "cutAt": 64,
+      "home": {
+        "abbr": "SGE",
+        "short": "Frankfurt",
+        "name": "Eintracht Frankfurt",
+        "primary": "#E1000F",
+        "secondary": "#1A1A1A"
+      },
+      "away": {
+        "abbr": "SVW",
+        "short": "Bremen",
+        "name": "SV Werder Bremen",
+        "primary": "#1D9053",
+        "secondary": "#FFFFFF"
+      }
+    },
+    {
+      "id": "rWlWhgSneTs",
+      "publishedAt": "2026-12-05T16:44:55Z",
+      "matchday": 12,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 63,
+      "cutAt": 59,
+      "home": {
+        "abbr": "B04",
+        "short": "Leverkusen",
+        "name": "Bayer 04 Leverkusen",
+        "primary": "#E32221",
+        "secondary": "#1A1A1A"
+      },
+      "away": {
+        "abbr": "BMG",
+        "short": "Gladbach",
+        "name": "Borussia Mönchengladbach",
+        "primary": "#1A1A1A",
+        "secondary": "#00B04F"
+      }
+    },
     {
       "id": "rW5-5y7SI6w",
       "publishedAt": "2026-12-04T21:42:35Z",

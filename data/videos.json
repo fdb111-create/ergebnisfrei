@@ -1,7 +1,191 @@
 {
   "region": "GB",
-  "updatedAt": "2026-12-06T21:17:24.000Z",
+  "updatedAt": "2026-12-07T02:35:33.214Z",
   "matches": [
+    {
+      "id": "MumcWIRg4sk",
+      "publishedAt": "2026-12-06T23:00:39Z",
+      "matchday": 12,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 234,
+      "cutAt": 230,
+      "home": {
+        "abbr": "SGE",
+        "short": "Frankfurt",
+        "name": "Eintracht Frankfurt",
+        "primary": "#E1000F",
+        "secondary": "#1A1A1A"
+      },
+      "away": {
+        "abbr": "SVW",
+        "short": "Bremen",
+        "name": "SV Werder Bremen",
+        "primary": "#1D9053",
+        "secondary": "#FFFFFF"
+      }
+    },
+    {
+      "id": "8hRx3d6sBC0",
+      "publishedAt": "2026-12-06T23:00:35Z",
+      "matchday": 12,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 245,
+      "cutAt": 241,
+      "home": {
+        "abbr": "FCB",
+        "short": "Bayern",
+        "name": "FC Bayern München",
+        "primary": "#DC052D",
+        "secondary": "#0066B2"
+      },
+      "away": {
+        "abbr": "PAD",
+        "short": "Paderborn",
+        "name": "SC Paderborn 07",
+        "primary": "#004E9E",
+        "secondary": "#009EE0"
+      }
+    },
+    {
+      "id": "fKyVEVvDZFw",
+      "publishedAt": "2026-12-06T23:00:34Z",
+      "matchday": 12,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 189,
+      "cutAt": 185,
+      "home": {
+        "abbr": "RBL",
+        "short": "Leipzig",
+        "name": "RB Leipzig",
+        "primary": "#DD0741",
+        "secondary": "#001F47"
+      },
+      "away": {
+        "abbr": "M05",
+        "short": "Mainz",
+        "name": "1. FSV Mainz 05",
+        "primary": "#C3141E",
+        "secondary": "#FFFFFF"
+      }
+    },
+    {
+      "id": "QGu3rjVsVjM",
+      "publishedAt": "2026-12-06T23:00:28Z",
+      "matchday": null,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 233,
+      "cutAt": 229,
+      "home": {
+        "abbr": "S04",
+        "short": "Schalke",
+        "name": "FC Schalke 04",
+        "primary": "#004D9D",
+        "secondary": "#FFFFFF"
+      },
+      "away": {
+        "abbr": "BVB",
+        "short": "Dortmund",
+        "name": "Borussia Dortmund",
+        "primary": "#FDE100",
+        "secondary": "#1A1A1A"
+      }
+    },
+    {
+      "id": "DF1EvW2VOXE",
+      "publishedAt": "2026-12-06T23:00:27Z",
+      "matchday": 12,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 185,
+      "cutAt": 181,
+      "home": {
+        "abbr": "FCA",
+        "short": "Augsburg",
+        "name": "FC Augsburg",
+        "primary": "#BA3733",
+        "secondary": "#46714D"
+      },
+      "away": {
+        "abbr": "KOE",
+        "short": "Köln",
+        "name": "1. FC Köln",
+        "primary": "#ED1C24",
+        "secondary": "#FFFFFF"
+      }
+    },
+    {
+      "id": "cwF3CkbDbDw",
+      "publishedAt": "2026-12-06T23:00:22Z",
+      "matchday": 12,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 243,
+      "cutAt": 239,
+      "home": {
+        "abbr": "B04",
+        "short": "Leverkusen",
+        "name": "Bayer 04 Leverkusen",
+        "primary": "#E32221",
+        "secondary": "#1A1A1A"
+      },
+      "away": {
+        "abbr": "BMG",
+        "short": "Gladbach",
+        "name": "Borussia Mönchengladbach",
+        "primary": "#1A1A1A",
+        "secondary": "#00B04F"
+      }
+    },
+    {
+      "id": "qRWJQoqD1Kc",
+      "publishedAt": "2026-12-06T23:00:12Z",
+      "matchday": 12,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 188,
+      "cutAt": 184,
+      "home": {
+        "abbr": "FCU",
+        "short": "Union Berlin",
+        "name": "1. FC Union Berlin",
+        "primary": "#EB1923",
+        "secondary": "#FFED02"
+      },
+      "away": {
+        "abbr": "HSV",
+        "short": "Hamburg",
+        "name": "Hamburger SV",
+        "primary": "#1A1A1A",
+        "secondary": "#0069B4"
+      }
+    },
+    {
+      "id": "uUB0whtzjoE",
+      "publishedAt": "2026-12-06T23:00:12Z",
+      "matchday": 12,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 181,
+      "cutAt": 177,
+      "home": {
+        "abbr": "SCF",
+        "short": "Freiburg",
+        "name": "SC Freiburg",
+        "primary": "#E2001A",
+        "secondary": "#1A1A1A"
+      },
+      "away": {
+        "abbr": "TSG",
+        "short": "Hoffenheim",
+        "name": "TSG Hoffenheim",
+        "primary": "#1C63B7",
+        "secondary": "#FFFFFF"
+      }
+    },
     {
       "id": "6uzznwsFAYw",
       "publishedAt": "2026-12-06T18:32:14Z",

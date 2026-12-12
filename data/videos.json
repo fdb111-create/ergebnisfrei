@@ -1,7 +1,30 @@
 {
   "region": "GB",
-  "updatedAt": "2026-12-11T06:36:04.846Z",
+  "updatedAt": "2026-12-12T06:33:00.349Z",
   "matches": [
+    {
+      "id": "WD0b98tV_2c",
+      "publishedAt": "2026-12-11T21:41:00Z",
+      "matchday": 13,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 63,
+      "cutAt": 59,
+      "home": {
+        "abbr": "HSV",
+        "short": "Hamburg",
+        "name": "Hamburger SV",
+        "primary": "#1A1A1A",
+        "secondary": "#0069B4"
+      },
+      "away": {
+        "abbr": "S04",
+        "short": "Schalke",
+        "name": "FC Schalke 04",
+        "primary": "#004D9D",
+        "secondary": "#FFFFFF"
+      }
+    },
     {
       "id": "MumcWIRg4sk",
       "publishedAt": "2026-12-06T23:00:39Z",
@@ -943,29 +966,6 @@
         "name": "Borussia Dortmund",
         "primary": "#FDE100",
         "secondary": "#1A1A1A"
-      }
-    },
-    {
-      "id": "uBw8eTgql9I",
-      "publishedAt": "2026-11-20T21:40:52Z",
-      "matchday": 10,
-      "secondTier": false,
-      "hasScore": false,
-      "duration": 65,
-      "cutAt": 61,
-      "home": {
-        "abbr": "FCB",
-        "short": "Bayern",
-        "name": "FC Bayern München",
-        "primary": "#DC052D",
-        "secondary": "#0066B2"
-      },
-      "away": {
-        "abbr": "KOE",
-        "short": "Köln",
-        "name": "1. FC Köln",
-        "primary": "#ED1C24",
-        "secondary": "#FFFFFF"
       }
     }
   ]

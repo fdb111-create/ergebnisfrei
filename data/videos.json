@@ -1,7 +1,237 @@
 {
   "region": "GB",
-  "updatedAt": "2026-12-13T05:13:52.900Z",
+  "updatedAt": "2026-12-14T04:24:13.237Z",
   "matches": [
+    {
+      "id": "nbFpyigAoxY",
+      "publishedAt": "2026-12-13T23:00:34Z",
+      "matchday": 13,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 189,
+      "cutAt": 185,
+      "home": {
+        "abbr": "PAD",
+        "short": "Paderborn",
+        "name": "SC Paderborn 07",
+        "primary": "#004E9E",
+        "secondary": "#009EE0"
+      },
+      "away": {
+        "abbr": "ELV",
+        "short": "Elversberg",
+        "name": "SV Elversberg",
+        "primary": "#000000",
+        "secondary": "#E30613"
+      }
+    },
+    {
+      "id": "HD28xBK8mGs",
+      "publishedAt": "2026-12-13T23:00:28Z",
+      "matchday": 13,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 242,
+      "cutAt": 238,
+      "home": {
+        "abbr": "HSV",
+        "short": "Hamburg",
+        "name": "Hamburger SV",
+        "primary": "#1A1A1A",
+        "secondary": "#0069B4"
+      },
+      "away": {
+        "abbr": "S04",
+        "short": "Schalke",
+        "name": "FC Schalke 04",
+        "primary": "#004D9D",
+        "secondary": "#FFFFFF"
+      }
+    },
+    {
+      "id": "DdXBz6ev0Jo",
+      "publishedAt": "2026-12-13T23:00:19Z",
+      "matchday": 13,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 191,
+      "cutAt": 187,
+      "home": {
+        "abbr": "PAD",
+        "short": "Paderborn",
+        "name": "SC Paderborn 07",
+        "primary": "#004E9E",
+        "secondary": "#009EE0"
+      },
+      "away": {
+        "abbr": "ELV",
+        "short": "Elversberg",
+        "name": "SV Elversberg",
+        "primary": "#000000",
+        "secondary": "#E30613"
+      }
+    },
+    {
+      "id": "jgGjM1gYg5I",
+      "publishedAt": "2026-12-13T23:00:18Z",
+      "matchday": 13,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 182,
+      "cutAt": 178,
+      "home": {
+        "abbr": "KOE",
+        "short": "Köln",
+        "name": "1. FC Köln",
+        "primary": "#ED1C24",
+        "secondary": "#FFFFFF"
+      },
+      "away": {
+        "abbr": "RBL",
+        "short": "Leipzig",
+        "name": "RB Leipzig",
+        "primary": "#DD0741",
+        "secondary": "#001F47"
+      }
+    },
+    {
+      "id": "Udhc-UZuxr0",
+      "publishedAt": "2026-12-13T23:00:09Z",
+      "matchday": 13,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 242,
+      "cutAt": 238,
+      "home": {
+        "abbr": "BMG",
+        "short": "Gladbach",
+        "name": "Borussia Mönchengladbach",
+        "primary": "#1A1A1A",
+        "secondary": "#00B04F"
+      },
+      "away": {
+        "abbr": "SGE",
+        "short": "Frankfurt",
+        "name": "Eintracht Frankfurt",
+        "primary": "#E1000F",
+        "secondary": "#1A1A1A"
+      }
+    },
+    {
+      "id": "0byKlahtybw",
+      "publishedAt": "2026-12-13T23:00:08Z",
+      "matchday": 13,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 247,
+      "cutAt": 243,
+      "home": {
+        "abbr": "TSG",
+        "short": "Hoffenheim",
+        "name": "TSG Hoffenheim",
+        "primary": "#1C63B7",
+        "secondary": "#FFFFFF"
+      },
+      "away": {
+        "abbr": "FCB",
+        "short": "Bayern",
+        "name": "FC Bayern München",
+        "primary": "#DC052D",
+        "secondary": "#0066B2"
+      }
+    },
+    {
+      "id": "EvCqlYwclRk",
+      "publishedAt": "2026-12-13T23:00:06Z",
+      "matchday": 13,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 241,
+      "cutAt": 237,
+      "home": {
+        "abbr": "BVB",
+        "short": "Dortmund",
+        "name": "Borussia Dortmund",
+        "primary": "#FDE100",
+        "secondary": "#1A1A1A"
+      },
+      "away": {
+        "abbr": "FCA",
+        "short": "Augsburg",
+        "name": "FC Augsburg",
+        "primary": "#BA3733",
+        "secondary": "#46714D"
+      }
+    },
+    {
+      "id": "Aw18JRIHk30",
+      "publishedAt": "2026-12-13T20:38:09Z",
+      "matchday": 13,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 67,
+      "cutAt": 63,
+      "home": {
+        "abbr": "SVW",
+        "short": "Bremen",
+        "name": "SV Werder Bremen",
+        "primary": "#1D9053",
+        "secondary": "#FFFFFF"
+      },
+      "away": {
+        "abbr": "B04",
+        "short": "Leverkusen",
+        "name": "Bayer 04 Leverkusen",
+        "primary": "#E32221",
+        "secondary": "#1A1A1A"
+      }
+    },
+    {
+      "id": "LoYdn68O2Vc",
+      "publishedAt": "2026-12-13T18:36:12Z",
+      "matchday": 13,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 70,
+      "cutAt": 66,
+      "home": {
+        "abbr": "TSG",
+        "short": "Hoffenheim",
+        "name": "TSG Hoffenheim",
+        "primary": "#1C63B7",
+        "secondary": "#FFFFFF"
+      },
+      "away": {
+        "abbr": "FCB",
+        "short": "Bayern",
+        "name": "FC Bayern München",
+        "primary": "#DC052D",
+        "secondary": "#0066B2"
+      }
+    },
+    {
+      "id": "k_jj6c9QYFY",
+      "publishedAt": "2026-12-13T16:33:25Z",
+      "matchday": 13,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 66,
+      "cutAt": 62,
+      "home": {
+        "abbr": "M05",
+        "short": "Mainz",
+        "name": "1. FSV Mainz 05",
+        "primary": "#C3141E",
+        "secondary": "#FFFFFF"
+      },
+      "away": {
+        "abbr": "SCF",
+        "short": "Freiburg",
+        "name": "SC Freiburg",
+        "primary": "#E2001A",
+        "secondary": "#1A1A1A"
+      }
+    },
     {
       "id": "7RBRmlnKu3I",
       "publishedAt": "2026-12-12T19:47:39Z",
@@ -713,259 +943,6 @@
         "name": "Borussia Mönchengladbach",
         "primary": "#1A1A1A",
         "secondary": "#00B04F"
-      }
-    },
-    {
-      "id": "SlfD9fhbfK0",
-      "publishedAt": "2026-11-22T23:00:38Z",
-      "matchday": 10,
-      "secondTier": false,
-      "hasScore": false,
-      "duration": 181,
-      "cutAt": 177,
-      "home": {
-        "abbr": "ELV",
-        "short": "Elversberg",
-        "name": "SV Elversberg",
-        "primary": "#000000",
-        "secondary": "#E30613"
-      },
-      "away": {
-        "abbr": "SCF",
-        "short": "Freiburg",
-        "name": "SC Freiburg",
-        "primary": "#E2001A",
-        "secondary": "#1A1A1A"
-      }
-    },
-    {
-      "id": "TIeusIZuHr4",
-      "publishedAt": "2026-11-22T23:00:37Z",
-      "matchday": 10,
-      "secondTier": false,
-      "hasScore": false,
-      "duration": 186,
-      "cutAt": 182,
-      "home": {
-        "abbr": "FCU",
-        "short": "Union Berlin",
-        "name": "1. FC Union Berlin",
-        "primary": "#EB1923",
-        "secondary": "#FFED02"
-      },
-      "away": {
-        "abbr": "RBL",
-        "short": "Leipzig",
-        "name": "RB Leipzig",
-        "primary": "#DD0741",
-        "secondary": "#001F47"
-      }
-    },
-    {
-      "id": "4wcq2of-eEI",
-      "publishedAt": "2026-11-22T23:00:35Z",
-      "matchday": 10,
-      "secondTier": false,
-      "hasScore": false,
-      "duration": 242,
-      "cutAt": 238,
-      "home": {
-        "abbr": "FCB",
-        "short": "Bayern",
-        "name": "FC Bayern München",
-        "primary": "#DC052D",
-        "secondary": "#0066B2"
-      },
-      "away": {
-        "abbr": "KOE",
-        "short": "Köln",
-        "name": "1. FC Köln",
-        "primary": "#ED1C24",
-        "secondary": "#FFFFFF"
-      }
-    },
-    {
-      "id": "chOt8WAx6Jo",
-      "publishedAt": "2026-11-22T23:00:35Z",
-      "matchday": 10,
-      "secondTier": false,
-      "hasScore": false,
-      "duration": 241,
-      "cutAt": 237,
-      "home": {
-        "abbr": "FCA",
-        "short": "Augsburg",
-        "name": "FC Augsburg",
-        "primary": "#BA3733",
-        "secondary": "#46714D"
-      },
-      "away": {
-        "abbr": "M05",
-        "short": "Mainz",
-        "name": "1. FSV Mainz 05",
-        "primary": "#C3141E",
-        "secondary": "#FFFFFF"
-      }
-    },
-    {
-      "id": "SiEqo0jnp7Q",
-      "publishedAt": "2026-11-22T23:00:28Z",
-      "matchday": 10,
-      "secondTier": false,
-      "hasScore": false,
-      "duration": 187,
-      "cutAt": 183,
-      "home": {
-        "abbr": "B04",
-        "short": "Leverkusen",
-        "name": "Bayer 04 Leverkusen",
-        "primary": "#E32221",
-        "secondary": "#1A1A1A"
-      },
-      "away": {
-        "abbr": "PAD",
-        "short": "Paderborn",
-        "name": "SC Paderborn 07",
-        "primary": "#004E9E",
-        "secondary": "#009EE0"
-      }
-    },
-    {
-      "id": "YxsFVuJQNag",
-      "publishedAt": "2026-11-22T23:00:26Z",
-      "matchday": 10,
-      "secondTier": false,
-      "hasScore": false,
-      "duration": 181,
-      "cutAt": 177,
-      "home": {
-        "abbr": "SGE",
-        "short": "Frankfurt",
-        "name": "Eintracht Frankfurt",
-        "primary": "#E1000F",
-        "secondary": "#1A1A1A"
-      },
-      "away": {
-        "abbr": "TSG",
-        "short": "Hoffenheim",
-        "name": "TSG Hoffenheim",
-        "primary": "#1C63B7",
-        "secondary": "#FFFFFF"
-      }
-    },
-    {
-      "id": "CcMEOKUjJak",
-      "publishedAt": "2026-11-22T23:00:25Z",
-      "matchday": 10,
-      "secondTier": false,
-      "hasScore": false,
-      "duration": 244,
-      "cutAt": 240,
-      "home": {
-        "abbr": "S04",
-        "short": "Schalke",
-        "name": "FC Schalke 04",
-        "primary": "#004D9D",
-        "secondary": "#FFFFFF"
-      },
-      "away": {
-        "abbr": "VfB",
-        "short": "Stuttgart",
-        "name": "VfB Stuttgart",
-        "primary": "#E32219",
-        "secondary": "#FFFFFF"
-      }
-    },
-    {
-      "id": "J9a2R2Zrfsw",
-      "publishedAt": "2026-11-22T23:00:12Z",
-      "matchday": 10,
-      "secondTier": false,
-      "hasScore": false,
-      "duration": 244,
-      "cutAt": 240,
-      "home": {
-        "abbr": "SVW",
-        "short": "Bremen",
-        "name": "SV Werder Bremen",
-        "primary": "#1D9053",
-        "secondary": "#FFFFFF"
-      },
-      "away": {
-        "abbr": "HSV",
-        "short": "Hamburg",
-        "name": "Hamburger SV",
-        "primary": "#1A1A1A",
-        "secondary": "#0069B4"
-      }
-    },
-    {
-      "id": "UCTzDuPO_SM",
-      "publishedAt": "2026-11-22T23:00:07Z",
-      "matchday": 10,
-      "secondTier": false,
-      "hasScore": false,
-      "duration": 244,
-      "cutAt": 240,
-      "home": {
-        "abbr": "BMG",
-        "short": "Gladbach",
-        "name": "Borussia Mönchengladbach",
-        "primary": "#1A1A1A",
-        "secondary": "#00B04F"
-      },
-      "away": {
-        "abbr": "BVB",
-        "short": "Dortmund",
-        "name": "Borussia Dortmund",
-        "primary": "#FDE100",
-        "secondary": "#1A1A1A"
-      }
-    },
-    {
-      "id": "AjoE-9Br7bk",
-      "publishedAt": "2026-11-22T18:39:40Z",
-      "matchday": 10,
-      "secondTier": false,
-      "hasScore": false,
-      "duration": 60,
-      "cutAt": 56,
-      "home": {
-        "abbr": "SVW",
-        "short": "Bremen",
-        "name": "SV Werder Bremen",
-        "primary": "#1D9053",
-        "secondary": "#FFFFFF"
-      },
-      "away": {
-        "abbr": "HSV",
-        "short": "Hamburg",
-        "name": "Hamburger SV",
-        "primary": "#1A1A1A",
-        "secondary": "#0069B4"
-      }
-    },
-    {
-      "id": "peRutfZlJmU",
-      "publishedAt": "2026-11-22T16:46:22Z",
-      "matchday": 10,
-      "secondTier": false,
-      "hasScore": false,
-      "duration": 60,
-      "cutAt": 56,
-      "home": {
-        "abbr": "FCA",
-        "short": "Augsburg",
-        "name": "FC Augsburg",
-        "primary": "#BA3733",
-        "secondary": "#46714D"
-      },
-      "away": {
-        "abbr": "M05",
-        "short": "Mainz",
-        "name": "1. FSV Mainz 05",
-        "primary": "#C3141E",
-        "secondary": "#FFFFFF"
       }
     }
   ]

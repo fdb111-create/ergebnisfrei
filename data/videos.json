@@ -1,6 +1,6 @@
 {
   "region": "GB",
-  "updatedAt": "2026-12-14T04:24:13.237Z",
+  "updatedAt": "2026-12-15T10:49:06.589Z",
   "matches": [
     {
       "id": "nbFpyigAoxY",
@@ -57,18 +57,18 @@
       "duration": 191,
       "cutAt": 187,
       "home": {
-        "abbr": "PAD",
-        "short": "Paderborn",
-        "name": "SC Paderborn 07",
-        "primary": "#004E9E",
-        "secondary": "#009EE0"
+        "abbr": "VfB",
+        "short": "Stuttgart",
+        "name": "VfB Stuttgart",
+        "primary": "#E32219",
+        "secondary": "#FFFFFF"
       },
       "away": {
-        "abbr": "ELV",
-        "short": "Elversberg",
-        "name": "SV Elversberg",
-        "primary": "#000000",
-        "secondary": "#E30613"
+        "abbr": "FCU",
+        "short": "Union Berlin",
+        "name": "1. FC Union Berlin",
+        "primary": "#EB1923",
+        "secondary": "#FFED02"
       }
     },
     {

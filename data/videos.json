@@ -1,7 +1,30 @@
 {
   "region": "GB",
-  "updatedAt": "2026-12-19T17:38:25.508Z",
+  "updatedAt": "2026-12-19T21:19:28.578Z",
   "matches": [
+    {
+      "id": "x-60PtVXA_U",
+      "publishedAt": "2026-12-19T19:39:50Z",
+      "matchday": null,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 62,
+      "cutAt": 58,
+      "home": {
+        "abbr": "RBL",
+        "short": "Leipzig",
+        "name": "RB Leipzig",
+        "primary": "#DD0741",
+        "secondary": "#001F47"
+      },
+      "away": {
+        "abbr": "BVB",
+        "short": "Dortmund",
+        "name": "Borussia Dortmund",
+        "primary": "#FDE100",
+        "secondary": "#1A1A1A"
+      }
+    },
     {
       "id": "qqgTYCGf1Hk",
       "publishedAt": "2026-12-19T16:44:11Z",
@@ -897,29 +920,6 @@
         "name": "RB Leipzig",
         "primary": "#DD0741",
         "secondary": "#001F47"
-      }
-    },
-    {
-      "id": "QOGRLUDveF4",
-      "publishedAt": "2026-11-28T19:51:59Z",
-      "matchday": 11,
-      "secondTier": false,
-      "hasScore": false,
-      "duration": 67,
-      "cutAt": 63,
-      "home": {
-        "abbr": "VfB",
-        "short": "Stuttgart",
-        "name": "VfB Stuttgart",
-        "primary": "#E32219",
-        "secondary": "#FFFFFF"
-      },
-      "away": {
-        "abbr": "SGE",
-        "short": "Frankfurt",
-        "name": "Eintracht Frankfurt",
-        "primary": "#E1000F",
-        "secondary": "#1A1A1A"
       }
     }
   ]

@@ -1,7 +1,30 @@
 {
   "region": "GB",
-  "updatedAt": "2026-12-19T23:55:14.274Z",
+  "updatedAt": "2026-12-20T17:46:50.601Z",
   "matches": [
+    {
+      "id": "T-6DUjyVg3A",
+      "publishedAt": "2026-12-20T16:32:50Z",
+      "matchday": 14,
+      "secondTier": false,
+      "hasScore": false,
+      "duration": 63,
+      "cutAt": 59,
+      "home": {
+        "abbr": "SCF",
+        "short": "Freiburg",
+        "name": "SC Freiburg",
+        "primary": "#E2001A",
+        "secondary": "#1A1A1A"
+      },
+      "away": {
+        "abbr": "VfB",
+        "short": "Stuttgart",
+        "name": "VfB Stuttgart",
+        "primary": "#E32219",
+        "secondary": "#FFFFFF"
+      }
+    },
     {
       "id": "x-60PtVXA_U",
       "publishedAt": "2026-12-19T19:39:50Z",
@@ -897,29 +920,6 @@
         "name": "FC Augsburg",
         "primary": "#BA3733",
         "secondary": "#46714D"
-      }
-    },
-    {
-      "id": "8nyJeEVu42g",
-      "publishedAt": "2026-11-29T16:39:32Z",
-      "matchday": 11,
-      "secondTier": false,
-      "hasScore": false,
-      "duration": 72,
-      "cutAt": 68,
-      "home": {
-        "abbr": "SCF",
-        "short": "Freiburg",
-        "name": "SC Freiburg",
-        "primary": "#E2001A",
-        "secondary": "#1A1A1A"
-      },
-      "away": {
-        "abbr": "RBL",
-        "short": "Leipzig",
-        "name": "RB Leipzig",
-        "primary": "#DD0741",
-        "secondary": "#001F47"
       }
     }
   ]

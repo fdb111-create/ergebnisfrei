@@ -1,6 +1,6 @@
 {
   "region": "GB",
-  "updatedAt": "2026-12-26T18:05:41.653Z",
+  "updatedAt": "2026-12-26T21:50:44.085Z",
   "matches": [
     {
       "id": "qR4RD_9RRCs",
@@ -874,29 +874,6 @@
         "name": "Borussia Dortmund",
         "primary": "#FDE100",
         "secondary": "#1A1A1A"
-      }
-    },
-    {
-      "id": "YZradnSYexs",
-      "publishedAt": "2026-12-05T19:49:37Z",
-      "matchday": 12,
-      "secondTier": false,
-      "hasScore": false,
-      "duration": 68,
-      "cutAt": 64,
-      "home": {
-        "abbr": "SGE",
-        "short": "Frankfurt",
-        "name": "Eintracht Frankfurt",
-        "primary": "#E1000F",
-        "secondary": "#1A1A1A"
-      },
-      "away": {
-        "abbr": "SVW",
-        "short": "Bremen",
-        "name": "SV Werder Bremen",
-        "primary": "#1D9053",
-        "secondary": "#FFFFFF"
       }
     }
   ]

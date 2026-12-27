@@ -1,6 +1,6 @@
 {
   "region": "GB",
-  "updatedAt": "2026-12-27T01:30:19.190Z",
+  "updatedAt": "2026-12-27T18:28:58.376Z",
   "matches": [
     {
       "id": "qR4RD_9RRCs",
@@ -851,29 +851,6 @@
         "name": "VfB Stuttgart",
         "primary": "#E32219",
         "secondary": "#FFFFFF"
-      }
-    },
-    {
-      "id": "_jrb7N98y_M",
-      "publishedAt": "2026-12-06T16:37:44Z",
-      "matchday": null,
-      "secondTier": false,
-      "hasScore": false,
-      "duration": 63,
-      "cutAt": 59,
-      "home": {
-        "abbr": "S04",
-        "short": "Schalke",
-        "name": "FC Schalke 04",
-        "primary": "#004D9D",
-        "secondary": "#FFFFFF"
-      },
-      "away": {
-        "abbr": "BVB",
-        "short": "Dortmund",
-        "name": "Borussia Dortmund",
-        "primary": "#FDE100",
-        "secondary": "#1A1A1A"
       }
     }
   ]

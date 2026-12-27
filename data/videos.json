@@ -1,6 +1,6 @@
 {
   "region": "GB",
-  "updatedAt": "2026-12-27T18:28:58.376Z",
+  "updatedAt": "2026-12-27T22:52:42.640Z",
   "matches": [
     {
       "id": "qR4RD_9RRCs",
@@ -827,29 +827,6 @@
         "short": "Hoffenheim",
         "name": "TSG Hoffenheim",
         "primary": "#1C63B7",
-        "secondary": "#FFFFFF"
-      }
-    },
-    {
-      "id": "6uzznwsFAYw",
-      "publishedAt": "2026-12-06T18:32:14Z",
-      "matchday": 12,
-      "secondTier": false,
-      "hasScore": false,
-      "duration": 62,
-      "cutAt": 58,
-      "home": {
-        "abbr": "ELV",
-        "short": "Elversberg",
-        "name": "SV Elversberg",
-        "primary": "#000000",
-        "secondary": "#E30613"
-      },
-      "away": {
-        "abbr": "VfB",
-        "short": "Stuttgart",
-        "name": "VfB Stuttgart",
-        "primary": "#E32219",
         "secondary": "#FFFFFF"
       }
     }

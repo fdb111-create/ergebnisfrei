@@ -1,6 +1,6 @@
 {
   "region": "GB",
-  "updatedAt": "2027-01-01T20:52:13.124Z",
+  "updatedAt": "2027-01-02T01:58:58.712Z",
   "matches": [
     {
       "id": "qR4RD_9RRCs",
@@ -621,29 +621,6 @@
         "name": "FC Augsburg",
         "primary": "#BA3733",
         "secondary": "#46714D"
-      }
-    },
-    {
-      "id": "WD0b98tV_2c",
-      "publishedAt": "2026-12-11T21:41:00Z",
-      "matchday": 13,
-      "secondTier": false,
-      "hasScore": false,
-      "duration": 63,
-      "cutAt": 59,
-      "home": {
-        "abbr": "HSV",
-        "short": "Hamburg",
-        "name": "Hamburger SV",
-        "primary": "#1A1A1A",
-        "secondary": "#0069B4"
-      },
-      "away": {
-        "abbr": "S04",
-        "short": "Schalke",
-        "name": "FC Schalke 04",
-        "primary": "#004D9D",
-        "secondary": "#FFFFFF"
       }
     }
   ]

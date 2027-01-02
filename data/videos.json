@@ -1,6 +1,6 @@
 {
   "region": "GB",
-  "updatedAt": "2027-01-02T01:58:58.712Z",
+  "updatedAt": "2027-01-02T18:57:03.860Z",
   "matches": [
     {
       "id": "qR4RD_9RRCs",
@@ -598,29 +598,6 @@
         "name": "Eintracht Frankfurt",
         "primary": "#E1000F",
         "secondary": "#1A1A1A"
-      }
-    },
-    {
-      "id": "IO8AQt8GMF0",
-      "publishedAt": "2026-12-12T16:38:13Z",
-      "matchday": 13,
-      "secondTier": false,
-      "hasScore": false,
-      "duration": 61,
-      "cutAt": 57,
-      "home": {
-        "abbr": "BVB",
-        "short": "Dortmund",
-        "name": "Borussia Dortmund",
-        "primary": "#FDE100",
-        "secondary": "#1A1A1A"
-      },
-      "away": {
-        "abbr": "FCA",
-        "short": "Augsburg",
-        "name": "FC Augsburg",
-        "primary": "#BA3733",
-        "secondary": "#46714D"
       }
     }
   ]
